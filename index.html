@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMSL Lab | University of Houston</title>
+  <meta name="description" content="The Smart Materials &amp; Structures Laboratory (SMSL) at the University of Houston.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonts: Inter (body) + Outfit (headings). Delete this line to use system fonts only. -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a class="brand-lab" href="index.html"><img src="images/lablogo.svg" alt="SMSL Lab - Smart Materials &amp; Structures Laboratory"></a>
+      <span class="brand-divider" aria-hidden="true"></span>
+      <a class="brand-uh" href="https://www.me.uh.edu/"><img src="images/UHlogo.png" alt="University of Houston, Department of Mechanical and Aerospace Engineering, Cullen College of Engineering"></a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="people.html">People</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="DWTB.html">DWTBs</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== Spotlight (rotating highlight). Copy a <section class="spotlight-slide"> to add one. ===== -->
+  <div class="spotlight" aria-roledescription="carousel" aria-label="Lab highlights">
+
+    <section class="spotlight-slide slide-dwtb is-active" aria-roledescription="slide">
+      <!-- To use your own photo: save it as images/dwtb-hero.jpg (about 1920x900). It replaces the built-in artwork. -->
+      <div class="container">
+        <div class="slide-text">
+          <p class="eyebrow">Featured project</p>
+          <h1>Decommissioned Wind Turbine Blades</h1>
+          <p>
+            Decommissioned wind turbine blades (DWTBs) are a growing challenge for the energy industry.
+            At SMSL, we study their materials and structures to better understand what can be done with them next.
+            Explore our goals and current projects.
+          </p>
+          <div class="slide-actions">
+            <a class="btn" href="DWTB.html">Learn more about our work on DWTBs</a>
+            <a class="btn light" href="research.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              Explore our research
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Optional photo credit chip: <span class="credit">Credit: Name via Source</span> -->
+    </section>
+
+    <section class="spotlight-slide slide-welcome" aria-roledescription="slide" aria-hidden="true">
+      <div class="container">
+        <div class="slide-text">
+          <p class="eyebrow">Meet our new members</p>
+          <h1>Welcome to the lab!</h1>
+          <p>
+            Cannon Roach and Astrid Ruiz joined SMSL as Ph.D. students in Fall 2026.
+            Meet the whole team on our People page.
+          </p>
+          <div class="slide-actions">
+            <a class="btn" href="people.html">Meet the team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="spotlight-controls">
+      <div class="container">
+        <div class="progress" aria-hidden="true"><span class="progress-fill"></span></div>
+        <div class="arrows">
+          <button class="arrow prev" aria-label="Previous highlight">&#10094;</button>
+          <button class="arrow next" aria-label="Next highlight">&#10095;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== About ===== -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">About the lab</p>
+      <h2>Smart Materials &amp; Structures Laboratory</h2>
+      <p class="lead">
+        <!-- Replace with 2-3 sentences describing the lab's mission and motivation. -->
+        The <strong>SMSL Lab</strong> at the University of Houston studies <em>[your research area]</em>.
+        We are motivated by <em>[the big problems your work addresses]</em>.
+      </p>
+      <p>
+        Recent research topics include <em>[topic 1]</em>, <em>[topic 2]</em>, and <em>[topic 3]</em>.
+      </p>
+
+      <!-- Suggested focus areas based on the lab name and logo. Edit titles and text freely. -->
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9L12 2z"/><path d="M12 11l8-4.5M12 11v9M12 11L4 6.5"/></svg></div>
+          <h3>Smart Materials</h3>
+          <p>Replace with one or two sentences about this research area.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg></div>
+          <h3>Structural Health Monitoring</h3>
+          <p>Replace with one or two sentences about this research area.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v11M12 11V3M12 11l6.9 4M12 11l-6.9 4"/><circle cx="12" cy="11" r="1.6"/></svg></div>
+          <h3>Energy Infrastructure</h3>
+          <p>Replace with one or two sentences about this research area.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Featured research ===== -->
+  <section class="section alt">
+    <div class="container">
+      <p class="eyebrow">Our work</p>
+      <h2>Featured Research</h2>
+      <p class="subtle">Selected recent works from the lab.</p>
+      <div class="card-grid">
+        <a class="card" href="https://doi.org/your-paper-1">
+          <img src="images/featured1.jpg" alt="">
+          <div class="card-body">
+            <span class="tag">New</span>
+            <h3>Title of your first featured paper</h3>
+            <div class="card-meta">Journal Name &middot; 2026</div>
+          </div>
+        </a>
+        <a class="card" href="https://doi.org/your-paper-2">
+          <img src="images/featured2.jpg" alt="">
+          <div class="card-body">
+            <h3>Title of your second featured paper</h3>
+            <div class="card-meta">Journal Name &middot; 2025</div>
+          </div>
+        </a>
+        <a class="card" href="https://doi.org/your-paper-3">
+          <img src="images/featured3.jpg" alt="">
+          <div class="card-body">
+            <h3>Title of your third featured paper</h3>
+            <div class="card-meta">Journal Name &middot; 2025</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery ===== -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">In the lab</p>
+      <h2>Research Gallery</h2>
+      <p class="subtle">A broader look at our work over the years.</p>
+      <div class="mosaic">
+        <figure><img src="images/gallery1.jpg" alt=""><figcaption>Lab group, Fall 2026</figcaption></figure>
+        <figure><img src="images/gallery2.jpg" alt=""><figcaption>Caption for figure 2</figcaption></figure>
+        <figure><img src="images/gallery3.jpg" alt=""><figcaption>Caption for figure 3</figcaption></figure>
+        <figure><img src="images/gallery4.jpg" alt=""><figcaption>Caption for figure 4</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== News ===== -->
+  <section class="section alt">
+    <div class="container">
+      <p class="eyebrow">What's happening</p>
+      <h2>Group News</h2>
+      <!-- Newest first. Copy an <li> to add an item. The newest 5 show by default. -->
+      <ul class="news-list">
+        <li><time>12/03/2026</time><p>Nathan successfully defended his Master's thesis! Congrats Nathan!</p></li>
+        <li><time>11/06/2026</time><p>Welcome to the new SMSL Lab website!</p></li>
+        <li><time>10/01/2026</time><p><strong>Example:</strong> Our paper is published in <em>Journal</em>. <a href="#">[Link]</a></p></li>
+        <li><time>08/28/2026</time><p>Himansu Shaw &amp; Hamdi Ben Amar win the Chevron Innovation Competition and take home the grand prize! Congrats!</p></li>
+        <li><time>08/24/2026</time><p>Welcome Cannon Roach &amp; Astrid Ruiz to the lab as Ph.D. students!</p></li>
+      </ul>
+      <button class="btn outline" id="more-news" style="margin-top:18px">Show older news</button>
+    </div>
+  </section>
+
+  <!-- ===== Supporters ===== -->
+  <section class="section" style="padding:44px 0">
+    <div class="container supporters">
+      <p class="eyebrow">Supported by</p>
+      <!-- Optional: wrap the image in <a href="OESI website URL"> ... </a> -->
+      <img src="images/oesi.png" alt="Ocean Energy Safety Institute">
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logos">
+        <img class="lab" src="images/lablogo.svg" alt="SMSL Lab logo">
+        <a href="https://www.me.uh.edu/"><img class="uh" src="images/UHlogo-white.png" alt="University of Houston, Department of Mechanical and Aerospace Engineering, Cullen College of Engineering"></a>
+      </div>
+      <p class="footer-address">
+        SMSL Lab<br>
+        Department of Mechanical and Aerospace Engineering<br>
+        University of Houston<br>
+        Cullen College of Engineering<br>
+        Office: W210, Engineering Building 2<br>
+        Houston, TX 77204<br>
+        <a href="mailto:GSong@Central.UH.EDU">GSong@Central.UH.EDU</a>
+      </p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul class="footer-links">
+        <li><a href="people.html">People</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="DWTB.html">Decommissioned Wind Turbine Blades</a></li>
+        <li><a href="mailto:GSong@Central.UH.EDU?subject=Prospective%20student%20inquiry">Prospective students: get in touch</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom-wrap"><div class="footer-bottom">&copy; 2026 SMSL Lab &middot; University of Houston</div></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
